@@ -1,0 +1,117 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 136 29% 8%;
+    --card: 0 0% 100%;
+    --card-foreground: 136 29% 8%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 136 29% 8%;
+    --primary: 148 52% 11%;
+    --primary-foreground: 40 33% 93%;
+    --secondary: 120 10% 94%;
+    --secondary-foreground: 148 52% 11%;
+    --muted: 120 10% 94%;
+    --muted-foreground: 148 10% 45%;
+    --accent: 120 10% 94%;
+    --accent-foreground: 148 52% 11%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 40 20% 88%;
+    --input: 40 20% 88%;
+    --ring: 148 52% 11%;
+    --radius: 0.125rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    color: #1a1a1a;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+/* ─── Premium utility classes ─── */
+@layer components {
+
+  /* CTA buttons */
+  .btn-gold {
+    @apply bg-golf-gold hover:bg-golf-gold-dark text-white font-sans font-medium
+           tracking-widest uppercase text-xs px-8 py-3.5
+           transition-colors duration-300;
+  }
+
+  .btn-gold-outline {
+    @apply border border-golf-gold text-golf-gold hover:bg-golf-gold hover:text-white
+           font-sans font-medium tracking-widest uppercase text-xs px-8 py-3.5
+           transition-colors duration-300;
+  }
+
+  .btn-ghost-white {
+    @apply border border-white/40 text-white hover:bg-white/10
+           font-sans font-medium tracking-widest uppercase text-xs px-8 py-3.5
+           transition-colors duration-300;
+  }
+
+  /* Cards */
+  .card-golf {
+    @apply bg-white border border-golf-cream-dark
+           hover:border-golf-gold/40 transition-all duration-300;
+  }
+
+  /* Sections */
+  .section-cream {
+    @apply bg-golf-cream;
+  }
+
+  .section-dark {
+    @apply bg-golf-green text-white;
+  }
+
+  .section-ink {
+    @apply bg-golf-ink text-white;
+  }
+
+  /* Nav */
+  .nav-golf {
+    @apply bg-golf-green text-white;
+  }
+
+  /* Mobile bottom CTA */
+  .mobile-cta-bar {
+    @apply fixed bottom-0 left-0 right-0 z-50
+           bg-golf-ink text-white border-t border-white/10
+           px-5 py-4 md:hidden;
+  }
+
+  /* Layout */
+  .page-container {
+    @apply max-w-7xl mx-auto px-5 sm:px-8 lg:px-12;
+  }
+
+  /* Gold decorative rule */
+  .gold-rule {
+    @apply w-12 h-px bg-golf-gold;
+  }
+
+  /* Overline label (e.g. "PRIVATE GOLF") */
+  .overline {
+    @apply font-sans text-xs tracking-widest2 uppercase text-golf-gold font-medium;
+  }
+
+  /* Badge */
+  .badge-availability {
+    @apply inline-flex items-center gap-1.5
+           bg-golf-ink/80 text-golf-gold-light text-xs tracking-widest uppercase
+           font-medium px-3 py-1;
+  }
+}
