@@ -21,7 +21,7 @@ export default function AvailabilityTab({ coach }: AvailabilityTabProps) {
     <div>
       <div className="flex items-center gap-3 mb-8">
         <span className="gold-rule" />
-        <h2 className="overline">Available Dates</h2>
+        <h2 className="overline">予約可能日</h2>
       </div>
 
       <p className="text-sm text-gray-400 mb-8 max-w-md leading-relaxed">
@@ -44,7 +44,7 @@ export default function AvailabilityTab({ coach }: AvailabilityTabProps) {
                 <Link
                   key={t}
                   href={`/book/${coach.id}?date=${slot.date}&time=${t}`}
-                  className="flex items-center gap-1.5 border border-golf-green/30 text-golf-green-mid text-[11px] tracking-widest uppercase px-4 py-2 hover:bg-golf-green hover:text-white hover:border-golf-green transition-colors"
+                  className="flex items-center gap-1.5 border border-golf-green/30 text-golf-green-mid text-[11px] tracking-widest px-4 py-2 hover:bg-golf-green hover:text-white hover:border-golf-green transition-colors"
                 >
                   <Clock className="h-3 w-3" />
                   {t}〜
@@ -57,7 +57,7 @@ export default function AvailabilityTab({ coach }: AvailabilityTabProps) {
 
       <div className="mt-12">
         <Link href={`/book/${coach.id}`}>
-          <button className="btn-gold">Reserve a Session</button>
+          <button className="btn-gold">セッションを予約する</button>
         </Link>
       </div>
     </div>

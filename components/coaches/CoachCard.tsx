@@ -32,12 +32,9 @@ export default function CoachCard({ coach, className }: CoachCardProps) {
           {/* Bottom info */}
           <div className="absolute bottom-0 inset-x-0 p-5">
             <p className="overline text-golf-gold-light mb-1">{coach.titleShort}</p>
-            <h3 className="font-serif text-2xl font-bold text-white leading-tight mb-1">
+            <h3 className="font-serif text-2xl font-bold text-white leading-tight mb-3">
               {coach.name}
             </h3>
-            <p className="text-[10px] tracking-widest uppercase text-white/40 mb-3">
-              {coach.nameEn}
-            </p>
 
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-1.5">
@@ -46,9 +43,9 @@ export default function CoachCard({ coach, className }: CoachCardProps) {
                 <span className="text-[10px] text-white/30">({coach.reviewCount})</span>
               </div>
               <div className="text-right">
-                <p className="text-[10px] text-white/30 tracking-widest uppercase">From</p>
+                <p className="text-[10px] text-white/30 tracking-widest">最低料金</p>
                 <p className="text-sm font-serif font-bold text-golf-gold-light">
-                  ¥{coach.priceFrom.toLocaleString()}<span className="text-[10px] font-normal text-white/30">/日</span>
+                  ¥{coach.priceFrom.toLocaleString()}<span className="text-[10px] font-normal text-white/30">／日</span>
                 </p>
               </div>
             </div>
@@ -57,8 +54,8 @@ export default function CoachCard({ coach, className }: CoachCardProps) {
 
         {/* Available badge */}
         <div className="bg-golf-green text-center py-2">
-          <span className="text-[10px] tracking-widest uppercase text-golf-gold-light">
-            Next Available · {coach.nextAvailable}
+          <span className="text-[10px] tracking-widest text-golf-gold-light">
+            次回空き ／ {coach.nextAvailable}
           </span>
         </div>
       </div>

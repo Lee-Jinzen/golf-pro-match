@@ -13,11 +13,11 @@ interface DetailTabsProps {
 }
 
 const tabs = [
-  { value: "overview", label: "Overview" },
-  { value: "lessons", label: "Sessions" },
-  { value: "availability", label: "Availability" },
-  { value: "reviews", label: "Reviews" },
-  { value: "policy", label: "Policy" },
+  { value: "overview", label: "概要" },
+  { value: "lessons", label: "セッション" },
+  { value: "availability", label: "予約可能日" },
+  { value: "reviews", label: "レビュー" },
+  { value: "policy", label: "ポリシー" },
 ];
 
 export default function DetailTabs({ coach }: DetailTabsProps) {
@@ -28,7 +28,7 @@ export default function DetailTabs({ coach }: DetailTabsProps) {
           <TabsTrigger
             key={tab.value}
             value={tab.value}
-            className="rounded-none border-b-2 border-transparent data-[state=active]:border-golf-gold data-[state=active]:text-golf-green data-[state=active]:bg-transparent text-gray-300 px-6 py-4 text-[11px] font-medium tracking-widest uppercase whitespace-nowrap"
+            className="rounded-none border-b-2 border-transparent data-[state=active]:border-golf-gold data-[state=active]:text-golf-green data-[state=active]:bg-transparent text-gray-300 px-6 py-4 text-[11px] font-medium tracking-widest whitespace-nowrap"
           >
             {tab.label}
           </TabsTrigger>

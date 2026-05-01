@@ -13,7 +13,7 @@ export default function RecommendedCoaches() {
           <div>
             <div className="flex items-center gap-3 mb-4">
               <span className="h-px w-8 bg-golf-gold" />
-              <span className="overline">Featured Professionals</span>
+              <span className="overline">注目の講師</span>
             </div>
             <h2 className="font-serif text-4xl sm:text-5xl font-bold text-golf-green leading-tight">
               注目の
@@ -23,9 +23,9 @@ export default function RecommendedCoaches() {
           </div>
           <Link
             href="/coaches"
-            className="text-[11px] tracking-widest uppercase text-golf-gold-dark hover:text-golf-green transition-colors border-b border-golf-gold pb-0.5 whitespace-nowrap self-start sm:self-auto"
+            className="text-[11px] tracking-widest text-golf-gold-dark hover:text-golf-green transition-colors border-b border-golf-gold pb-0.5 whitespace-nowrap self-start sm:self-auto"
           >
-            All Professionals →
+            講師一覧へ →
           </Link>
         </div>
 

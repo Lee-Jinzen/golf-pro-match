@@ -11,7 +11,7 @@ export default function PolicyTab({ coach }: PolicyTabProps) {
       <section>
         <div className="flex items-center gap-3 mb-5">
           <span className="gold-rule" />
-          <h2 className="overline">Cancellation Policy</h2>
+          <h2 className="overline">キャンセルポリシー</h2>
         </div>
         <div className="border-l-2 border-golf-gold/40 pl-6 max-w-xl">
           <p className="text-sm text-gray-600 leading-loose">{coach.cancellationPolicy}</p>
@@ -21,7 +21,7 @@ export default function PolicyTab({ coach }: PolicyTabProps) {
       <section>
         <div className="flex items-center gap-3 mb-5">
           <span className="gold-rule" />
-          <h2 className="overline">Booking Process</h2>
+          <h2 className="overline">予約の流れ</h2>
         </div>
         <ul className="space-y-5 max-w-lg">
           {[
@@ -57,7 +57,7 @@ export default function PolicyTab({ coach }: PolicyTabProps) {
       <section>
         <div className="flex items-center gap-3 mb-5">
           <span className="gold-rule" />
-          <h2 className="overline">Payment</h2>
+          <h2 className="overline">お支払い</h2>
         </div>
         <div className="flex gap-4 max-w-lg">
           <div className="h-8 w-8 border border-golf-gold/20 flex items-center justify-center shrink-0">

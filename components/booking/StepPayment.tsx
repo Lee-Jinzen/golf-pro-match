@@ -47,7 +47,7 @@ export default function StepPayment({
   return (
     <div>
       <h2 className="font-serif text-xl font-bold text-golf-green mb-1">
-        Step 3: 確認・決済
+        ステップ3: 確認・決済
       </h2>
       <p className="text-sm text-gray-500 mb-6">内容をご確認の上、予約を確定してください</p>
 

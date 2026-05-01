@@ -11,6 +11,7 @@ import { Suspense } from "react";
 function AccountContent() {
   const searchParams = useSearchParams();
   const justBooked = searchParams.get("booked") === "1";
+  const justApplied = searchParams.get("applied") === "1";
 
   const confirmed = customerBookings.filter((b) => b.status === "confirmed");
   const completed = customerBookings.filter((b) => b.status === "completed");
@@ -26,6 +27,17 @@ function AccountContent() {
               <p className="font-semibold text-emerald-700">予約が完了しました！</p>
               <p className="text-sm text-emerald-600">
                 コーチからの確認メールをお待ちください（通常24時間以内）。
+              </p>
+            </div>
+          </div>
+        )}
+        {justApplied && (
+          <div className="bg-emerald-50 border border-emerald-200 rounded p-4 flex items-center gap-3 mb-6 animate-fade-in">
+            <CheckCircle2 className="h-5 w-5 text-emerald-500 shrink-0" />
+            <div>
+              <p className="font-semibold text-emerald-700">セミナーへの応募が完了しました！</p>
+              <p className="text-sm text-emerald-600">
+                ご登録のメールアドレスに受付完了通知をお送りしました。
               </p>
             </div>
           </div>

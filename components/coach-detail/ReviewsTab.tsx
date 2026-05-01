@@ -29,7 +29,7 @@ export default function ReviewsTab({ coach }: ReviewsTabProps) {
         <div>
           <p className="font-serif text-6xl font-bold text-golf-green">{coach.rating}</p>
           <Stars rating={Math.round(coach.rating)} />
-          <p className="text-xs text-gray-300 mt-1 tracking-widest uppercase">{coach.reviewCount} reviews</p>
+          <p className="text-xs text-gray-300 mt-1 tracking-widest">{coach.reviewCount}件のレビュー</p>
         </div>
         <div className="h-16 w-px bg-gray-100" />
         <div>
@@ -43,7 +43,7 @@ export default function ReviewsTab({ coach }: ReviewsTabProps) {
       {/* Reviews */}
       <div className="space-y-10">
         {reviews.length === 0 ? (
-          <p className="text-gray-300 text-center py-12 font-serif text-lg">No reviews yet.</p>
+          <p className="text-gray-300 text-center py-12 font-serif text-lg">まだレビューはありません。</p>
         ) : (
           reviews.map((review) => (
             <div key={review.id} className="flex gap-5 pb-10 border-b border-gray-50 last:border-none">
@@ -60,8 +60,8 @@ export default function ReviewsTab({ coach }: ReviewsTabProps) {
                   </div>
                   <Stars rating={review.rating} />
                 </div>
-                <p className="text-[10px] tracking-widest uppercase text-gray-300 mb-3">
-                  {review.date} · {review.lessonType}
+                <p className="text-[10px] tracking-widest text-gray-300 mb-3">
+                  {review.date} ／ {review.lessonType}
                 </p>
                 <p className="text-sm text-gray-600 leading-loose">{review.comment}</p>
               </div>

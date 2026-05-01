@@ -31,7 +31,7 @@ export default function AdminPage() {
             </h1>
           </div>
           <span className="text-xs bg-red-50 border border-red-200 text-red-600 px-3 py-1 rounded">
-            Admin Access
+            管理者アクセス
           </span>
         </div>
 

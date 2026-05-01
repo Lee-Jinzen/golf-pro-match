@@ -12,7 +12,7 @@ export default function OverviewTab({ coach }: OverviewTabProps) {
       <section>
         <div className="flex items-center gap-3 mb-5">
           <span className="gold-rule" />
-          <h2 className="overline">Profile</h2>
+          <h2 className="overline">プロフィール</h2>
         </div>
         <p className="text-gray-600 leading-[2] text-base max-w-2xl">{coach.bio}</p>
       </section>
@@ -21,7 +21,7 @@ export default function OverviewTab({ coach }: OverviewTabProps) {
       <section>
         <div className="flex items-center gap-3 mb-5">
           <span className="gold-rule" />
-          <h2 className="overline">Career Highlights</h2>
+          <h2 className="overline">主な経歴</h2>
         </div>
         <ul className="space-y-3 max-w-xl">
           {coach.career.map((c, i) => (
@@ -37,7 +37,7 @@ export default function OverviewTab({ coach }: OverviewTabProps) {
       <section>
         <div className="flex items-center gap-3 mb-5">
           <span className="gold-rule" />
-          <h2 className="overline">Focus Areas</h2>
+          <h2 className="overline">得意分野</h2>
         </div>
         <div className="flex flex-wrap gap-2">
           {coach.specialties.map((s) => (
@@ -55,7 +55,7 @@ export default function OverviewTab({ coach }: OverviewTabProps) {
       <section>
         <div className="flex items-center gap-3 mb-5">
           <span className="gold-rule" />
-          <h2 className="overline">Credentials</h2>
+          <h2 className="overline">資格・認定</h2>
         </div>
         <ul className="space-y-2 max-w-xl">
           {coach.qualifications.map((q, i) => (
@@ -71,7 +71,7 @@ export default function OverviewTab({ coach }: OverviewTabProps) {
       <section>
         <div className="flex items-center gap-3 mb-5">
           <span className="gold-rule" />
-          <h2 className="overline">Available Courses</h2>
+          <h2 className="overline">対応コース</h2>
         </div>
         <ul className="space-y-3">
           {coach.courses.map((c, i) => (

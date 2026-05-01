@@ -27,7 +27,7 @@ export default function StepLocation({
   return (
     <div>
       <h2 className="font-serif text-xl font-bold text-golf-green mb-1">
-        Step 2: コース・レッスンを選択
+        ステップ2: コース・レッスンを選択
       </h2>
       <p className="text-sm text-gray-500 mb-6">
         ご希望のゴルフコースとレッスンメニューを選んでください

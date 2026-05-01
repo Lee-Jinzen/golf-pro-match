@@ -38,13 +38,13 @@ export default function CoachesPage() {
         <div className="page-container">
           <div className="flex items-center gap-4 mb-4">
             <span className="h-px w-8 bg-golf-gold/50" />
-            <span className="overline text-golf-gold-light">Elite Professionals</span>
+            <span className="overline text-golf-gold-light">講師一覧</span>
           </div>
           <h1 className="font-serif text-4xl sm:text-5xl font-bold leading-tight">
             プロフェッショナル
           </h1>
           <p className="text-white/40 mt-3 text-sm tracking-wide">
-            {filtered.length} professionals available
+            該当 {filtered.length} 名
           </p>
         </div>
       </div>

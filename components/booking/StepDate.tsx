@@ -35,7 +35,7 @@ export default function StepDate({
   return (
     <div>
       <h2 className="font-serif text-xl font-bold text-golf-green mb-1">
-        Step 1: 日時を選択
+        ステップ1: 日時を選択
       </h2>
       <p className="text-sm text-gray-500 mb-6">
         ご希望の日程と開始時刻を選んでください

@@ -12,7 +12,7 @@ export default function LessonsTab({ coach }: LessonsTabProps) {
     <div>
       <div className="flex items-center gap-3 mb-8">
         <span className="gold-rule" />
-        <h2 className="overline">Sessions & Programs</h2>
+        <h2 className="overline">セッション・プログラム</h2>
       </div>
 
       <div className="space-y-0 divide-y divide-gray-100">
@@ -49,7 +49,7 @@ export default function LessonsTab({ coach }: LessonsTabProps) {
 
             {/* Price + CTA */}
             <div className="lg:text-right shrink-0 lg:min-w-[180px]">
-              <p className="text-[10px] tracking-widest uppercase text-gray-300 mb-1">Fee</p>
+              <p className="text-[10px] tracking-widest text-gray-300 mb-1">料金</p>
               <p className="font-serif text-3xl font-bold text-golf-green mb-0.5">
                 ¥{(lesson.price / 10000).toFixed(0)}<span className="text-lg">万</span>
               </p>

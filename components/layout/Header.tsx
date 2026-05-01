@@ -5,9 +5,10 @@ import Link from "next/link";
 import { Menu, X } from "lucide-react";
 
 const navLinks = [
-  { href: "/coaches", label: "Professionals" },
-  { href: "/account", label: "My Sessions" },
-  { href: "/pro", label: "For Pros" },
+  { href: "/seminars", label: "セミナー" },
+  { href: "/the-person", label: "インタビュー" },
+  { href: "/coaches", label: "講師" },
+  { href: "/account", label: "マイページ" },
 ];
 
 export default function Header() {
@@ -33,7 +34,7 @@ export default function Header() {
               <Link
                 key={link.href}
                 href={link.href}
-                className="text-[11px] tracking-widest uppercase text-white/60 hover:text-golf-gold-light transition-colors duration-200"
+                className="text-[11px] tracking-widest text-white/60 hover:text-golf-gold-light transition-colors duration-200"
               >
                 {link.label}
               </Link>
@@ -44,12 +45,12 @@ export default function Header() {
           <div className="hidden md:flex items-center gap-6">
             <Link
               href="/account"
-              className="text-[11px] tracking-widest uppercase text-white/60 hover:text-white transition-colors"
+              className="text-[11px] tracking-widest text-white/60 hover:text-white transition-colors"
             >
-              Sign In
+              ログイン
             </Link>
-            <Link href="/coaches" className="btn-gold">
-              Reserve
+            <Link href="/seminars" className="btn-gold">
+              申し込む
             </Link>
           </div>
 
@@ -72,15 +73,15 @@ export default function Header() {
               <Link
                 key={link.href}
                 href={link.href}
-                className="text-[11px] tracking-widest uppercase text-white/60 hover:text-golf-gold-light transition-colors"
+                className="text-[11px] tracking-widest text-white/60 hover:text-golf-gold-light transition-colors"
                 onClick={() => setMobileOpen(false)}
               >
                 {link.label}
               </Link>
             ))}
             <div className="pt-4 border-t border-white/10">
-              <Link href="/coaches" onClick={() => setMobileOpen(false)}>
-                <button className="btn-gold w-full">Reserve a Session</button>
+              <Link href="/seminars" onClick={() => setMobileOpen(false)}>
+                <button className="btn-gold w-full">セミナーに申し込む</button>
               </Link>
             </div>
           </div>

@@ -23,12 +23,12 @@ export default function Footer() {
 
           {/* Links */}
           <div>
-            <h3 className="text-[10px] tracking-widest uppercase text-white/30 mb-5">Service</h3>
+            <h3 className="text-[10px] tracking-widest text-white/30 mb-5">サービス</h3>
             <ul className="space-y-3">
               {[
-                { href: "/coaches", label: "Professionals" },
-                { href: "/account", label: "My Sessions" },
-                { href: "/pro", label: "Join as Pro" },
+                { href: "/coaches", label: "講師一覧" },
+                { href: "/account", label: "マイページ" },
+                { href: "/pro", label: "講師登録" },
               ].map((l) => (
                 <li key={l.href}>
                   <Link href={l.href} className="text-xs tracking-wide text-white/50 hover:text-golf-gold-light transition-colors">
@@ -40,13 +40,13 @@ export default function Footer() {
           </div>
 
           <div>
-            <h3 className="text-[10px] tracking-widest uppercase text-white/30 mb-5">Company</h3>
+            <h3 className="text-[10px] tracking-widest text-white/30 mb-5">会社情報</h3>
             <ul className="space-y-3">
               {[
-                { href: "#", label: "About" },
-                { href: "#", label: "Privacy Policy" },
-                { href: "#", label: "Terms of Service" },
-                { href: "/admin", label: "Admin" },
+                { href: "#", label: "運営会社" },
+                { href: "#", label: "プライバシーポリシー" },
+                { href: "#", label: "利用規約" },
+                { href: "/admin", label: "管理画面" },
               ].map((l) => (
                 <li key={l.href}>
                   <Link href={l.href} className="text-xs tracking-wide text-white/50 hover:text-golf-gold-light transition-colors">
@@ -59,11 +59,11 @@ export default function Footer() {
         </div>
 
         <div className="mt-16 pt-8 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-3">
-          <p className="text-[10px] tracking-widest uppercase text-white/20">
-            © 2024 Private Golf Pro Match. All rights reserved.
+          <p className="text-[10px] tracking-widest text-white/20">
+            © 2024 Private Golf Pro Match
           </p>
-          <p className="text-[10px] tracking-widest uppercase text-white/20">
-            By Appointment Only
+          <p className="text-[10px] tracking-widest text-white/20">
+            完全予約制
           </p>
         </div>
       </div>
